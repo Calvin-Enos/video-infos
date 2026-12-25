@@ -1,0 +1,7 @@
+# Runtime : 100 % bibliothèque standard Python, zéro dépendance pip.
+# video_infos_optimise.py n'importe que la stdlib (Python 3.9+).
+# ffmpeg et ffprobe restent des outils système, pas des paquets Python.
+#
+# Développement (tests) — facultatif, hors runtime :
+#   python -m pip install pytest
+# pytest
