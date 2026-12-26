@@ -3,13 +3,10 @@
 video_infos_optimise.py - Toutes les informations d'un fichier vidéo (version optimisée)
 =======================================================================================
 
-USER STORY
-  En tant qu'utilisateur,
-  je lance le script et je colle le chemin d'une vidéo (ou d'un dossier) dans le terminal,
-  je vois d'abord un tableau de synthèse et la liste des pistes, puis toutes les informations
-  classées par sections dans des tableaux ASCII alignés. Un rapport texte garde aussi le détail
-  technique complet, et je peux coller une autre vidéo. En quittant, un récapitulatif de la
-  session résume toutes les vidéos analysées.
+Analyse une vidéo ou toutes les vidéos d'un dossier. Affiche d'abord un tableau
+de synthèse et la liste des pistes, puis les informations classées par sections
+dans des tableaux ASCII alignés. Un rapport texte conserve le détail technique
+complet. En fin de session, un récapitulatif résume toutes les vidéos analysées.
 
 Ce qui est affiché
   - Synthèse  : définition, durée, taille, débit, codecs, images/s
